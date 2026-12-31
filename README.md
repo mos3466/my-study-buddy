@@ -1,25 +1,43 @@
-# My Study Buddy — النسخة الأولى
+# My Study Buddy
 
-موقع دراسي شخصي باللغة العربية باستخدام HTML وCSS وJavaScript فقط.
+A personal study-planning website built with HTML, CSS, and JavaScript. The interface is in Arabic and is designed to help students organize their academic tasks and study schedule.
 
-## التشغيل
+## Features
 
-1. فك ضغط الملف.
-2. افتح `index.html` في المتصفح مباشرة.
-3. أو من داخل المجلد شغّل `python -m http.server 8000` ثم افتح `http://localhost:8000`.
+- Dashboard with upcoming dates, tasks, and study statistics.
+- Add, edit, and delete exams, quizzes, and assignments.
+- Add and manage courses.
+- Monthly calendar.
+- Checkable tasks and progress tracking.
+- Suggested study plans based on exam dates and an approximate number of chapters.
+- A rule-based demo chat that can recognize ISO-formatted dates and ask for confirmation before saving. It is not a real AI assistant.
+- Local data storage using the browser's `localStorage`.
+- In-site reminders when the website is opened. Background or external browser notifications are not included.
 
-## الوظائف
+## Technologies
 
-- لوحة تحكم بمواعيد ومهام وإحصائيات.
-- إضافة وتعديل وحذف الاختبارات والكويزات والتسليمات.
-- إضافة مواد دراسية.
-- تقويم شهري.
-- مهام قابلة للتأشير وحفظ نسبة الإنجاز.
-- خطة مذاكرة إرشادية بناءً على تاريخ الاختبار وعدد الفصول التقريبي.
-- محادثة تجريبية تعتمد على قواعد بسيطة (ليست AI حقيقيًا)، تتعرف على تواريخ ISO وتطلب تأكيد الحفظ.
-- حفظ محلي في localStorage.
-- تذكير داخل الموقع عند فتحه؛ لا توجد إشعارات خارج المتصفح أو في الخلفية.
+- HTML
+- CSS
+- JavaScript
+- Browser `localStorage`
 
-## ملاحظات
+## Run Locally
 
-البيانات الأولية تجريبية ويمكن إعادة ضبطها من الإعدادات. لا يوجد خادم أو حسابات أو قاعدة بيانات سحابية في هذه النسخة. حفظ البيانات مرتبط بالمتصفح والجهاز، وقد تضيع عند مسح بيانات الموقع. استخدم تاريخ YYYY-MM-DD في المحادثة.
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open `index.html` in a browser.
+
+Alternatively, start a local server from the project folder:
+
+```bash
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## Notes and Limitations
+
+- The project uses sample data that can be reset from the settings.
+- This version does not include a backend, user accounts, or cloud database.
+- Data is stored in the current browser on the current device. Clearing the website's browser data may remove it.
+- Dates entered in the demo chat should use the `YYYY-MM-DD` format.
